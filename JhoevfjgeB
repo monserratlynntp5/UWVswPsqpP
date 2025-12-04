@@ -1,0 +1,37 @@
+```python
+import random
+
+# Generate a random list of 10 numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Shuffle the list
+random.shuffle(random_list)
+
+# Print the shuffled list
+print(random_list)
+
+# Find the sum of the list
+total_sum = sum(random_list)
+
+# Print the total sum
+print(total_sum)
+
+# Calculate the average of the list
+average = total_sum / len(random_list)
+
+# Print the average
+print(average)
+
+# Sort the list in ascending order
+random_list.sort()
+
+# Print the sorted list
+print(random_list)
+
+# Find the maximum and minimum values in the list
+max_value = max(random_list)
+min_value = min(random_list)
+
+# Print the maximum and minimum values
+print(f"Max value: {max_value}, Min value: {min_value}")
+```
